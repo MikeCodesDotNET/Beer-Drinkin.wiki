@@ -7,5 +7,10 @@ The BeerDrinkin backend systems primary responsibility is to perform basic data 
 The major functions the BeerDrinkin backend system must perform are as follows: 1. Receive data from BreweryDB using WebHooks. 2. Store and retrieve user data from a Microsoft SQL Server instance in Azure. 3. Collect META data on beer checkins for further processing in Machine Learning 4. Process Images (Azure oxford tooling for cropping and nudity detection).
 
 #General Description
-* System functions
-* User Characteristics
+The remainder of this document contains a more detailed description of the BeerDrinkin project system and the requirements necessary to design and build the system. 
+
+Section 1 provides a general description of the product and how it should work. Section 2 covers the Azure backend service and section 3 describes the client applications in detail.
+
+#General Description
+## System Functions
+BeerDrinkin shall provide a social platform for beer lovers to share and review beers that they've consumed. With this data it shall be possible make accurate predictions for future beers the users may enjoy. To facilitate these requirements, the system shall allow users to search for beers using keywords and barcode as well as supporting the ability to create new beers which are missing from the database. The user shall be able to see a list of all the beers they've consumed as well as the ratings that they've provided. 
