@@ -1,6 +1,6 @@
 #Table of Contents
 #Introduction
-* Purpose
+* [Purpose](https://github.com/MikeCodesDotNet/BeerDrinkin/wiki/Purpose)
 * Scope
 * Definitions, Acronyms and Abbreviations
 * References
