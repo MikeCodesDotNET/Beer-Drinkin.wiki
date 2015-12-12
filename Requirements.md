@@ -1,14 +1,12 @@
-## Client Apps
-### iOS
-* The application for Apple's iOS operating system shall be developed using [Xamarin.iOS](http:www.xamarin.com) with the traditional approach (non-Forms). 
-* It should only support iOS 9 or above. 
-* 
+#Table of Contents
+#Introduction
+* Purpose
+* Scope
+* Definitions, Acronyms and Abbreviations
+* References
+* Overview
 
-### Android
-* The application for Google's Android operating system shall be developed using [Xamarin.Android](http:www.xamarin.com) with the traditional approach (non-Forms).
+#General Description
+* System functions
+* User Characteristics
 
-### Windows Phone
-* The application for Microsoft's Windows Phone operating system shall be developed as a Universal Windows App. It should support both the Desktop and Mobile and be written in C#. 
-
-
-## Backend
