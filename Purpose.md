@@ -1,2 +1,0 @@
-The primary goal of this document is to provide a complete and accurate list of requirements for the BeerDrinkin mobile and  backend system. Upon completion, the document will provide a common point of reference for system expectations.
-The primary audience of this document includes, but is not limited to, the designers and developers of the system and the end user. The document may also be of interest as a reference for individuals using Xamarin in similar projects.
