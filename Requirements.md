@@ -2,7 +2,7 @@
 #Introduction
 * [Purpose](https://github.com/MikeCodesDotNet/BeerDrinkin/wiki/Purpose)
 * [Scope](https://github.com/MikeCodesDotNet/BeerDrinkin/wiki/Scope)
-* Definitions, Acronyms and Abbreviations
+* [Definitions, Acronyms and Abbreviations](https://github.com/MikeCodesDotNet/BeerDrinkin/wiki/Definitions,-Acronyms-and-Abbreviations)
 * References
 * Overview
 
