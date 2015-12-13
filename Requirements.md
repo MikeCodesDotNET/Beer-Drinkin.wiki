@@ -56,3 +56,26 @@ The keyword search functionality of BeerDrinkin will leverage Microsoft's Azure 
 This feature depends on the users device featuring a rear facing camera.
 * It shall be possible to scan a beer's barcode and navigate to the beer details view. 
 * It shall be possible to search RateBeer for the beer name if the Unique Product Code (UPC) is not found within the BeerDrinkin Database. It should then create a keyword search query based on the returned value. 
+
+####Search Results
+* The search results shall be displayed in a table view. 
+* Each beer or brewery returned shall be displayed in an individual table cell. 
+* The the table cell for a beer should contain the beer's name. 
+* The the table cell for a beer should contain the beer's manufacturer (brewery).
+* The the table cell for a beer should contain the beer's ABV.
+* The the table cell for a beer should contain the beers label image as an icon.   
+
+##Beer details
+Once the user has searched for a beer, they should be able to view the beers details. 
+* The beer's label image should be in a header view which uses parallax to resize and stretch. 
+* The view should contain the beers name. 
+* The view should contain the beers manufacturer. 
+* The view should contain the number of times the beer has be consumed (checked in) for all users. 
+* The view should contain the beers ABV.
+* The view should contain the average rating of the beer (from 1 to 5). 
+* The view should contain the beers description. 
+* The view should contain photos of the beers created from other users. 
+* The view should contain a button titled 'Check In' which allows the user to record that they've consumed the beer. 
+
+##Check In
+* It shall be possible to save a beer to the 'My beers' view using the check-in functionality. 
