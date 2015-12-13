@@ -97,4 +97,17 @@ All beers the user consumed shall be found in the 'My Beers' view. This will inc
 * The the table cell for a beer should contain the beers label image as an icon.  
 * The the table cell for a beer should contain the number of times the currently signed in user has consumed the beer. 
 * Tapping on a table cell should display the beers detail view. 
-* [iOS] It should be possible to 3D-Touch a cell to peek and pop its detail view.
+* It should be possible to 3D-Touch a cell to peek and pop its detail view. [**iOS**]
+
+##Account Page
+* It shall be possible to view all current user photos uploaded to Azure storage.
+* It shall be possible to see the number of views for the current user.
+* It shall be possible to see the number of beers consumed for the current user.
+* It shall be possible to see the number of beer ratings for the current user.
+* It shall be possible to access the apps settings. 
+
+##Feed
+* It should be possible to view a feed of events from the BeerDrinkin backend. 
+* It should report new beers added to the database
+* It should show trending beers
+* It should show popular beers for the local area.
