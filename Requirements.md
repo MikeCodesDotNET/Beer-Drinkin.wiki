@@ -52,5 +52,7 @@ The keyword search functionality of BeerDrinkin will leverage Microsoft's Azure 
 * It shall be possible to filter search results by brewery and abv. 
 * It shall be possible to offer spelling corrections. 
 
-
-
+####Barcode Search
+This feature depends on the users device featuring a rear facing camera.
+* It shall be possible to scan a beer's barcode and navigate to the beer details view. 
+* It shall be possible to search RateBeer for the beer name if the Unique Product Code (UPC) is not found within the BeerDrinkin Database. It should then create a keyword search query based on the returned value. 
