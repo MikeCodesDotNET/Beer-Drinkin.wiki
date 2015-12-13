@@ -84,5 +84,17 @@ Once the user has searched for a beer, they should be able to view the beers det
 * It shall be possible to rate a beer from 1 to 5 using stars (much like the app store). 
 * It shall be possible to take 3 photos per beer. 
 * It shall be possible to write a review for the beer. 
+* It shall be possible to save the users longitude and latitude. 
 
-
+##My Beers
+All beers the user consumed shall be found in the 'My Beers' view. This will include the following functionality: 
+* If not beers are found to have been checked-in, the user will presented with a placeholder view.
+* It shall be possible to swipe to delete beer items for the selected user.
+* The view shall display beers in a table. 
+* The the table cell for a beer should contain the beer's name. 
+* The the table cell for a beer should contain the beer's manufacturer (brewery).
+* The the table cell for a beer should contain the beer's ABV.
+* The the table cell for a beer should contain the beers label image as an icon.  
+* The the table cell for a beer should contain the number of times the currently signed in user has consumed the beer. 
+* Tapping on a table cell should display the beers detail view. 
+* [iOS] It should be possible to 3D-Touch a cell to peek and pop its detail view.
