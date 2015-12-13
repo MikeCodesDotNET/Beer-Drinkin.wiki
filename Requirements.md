@@ -79,3 +79,10 @@ Once the user has searched for a beer, they should be able to view the beers det
 
 ##Check In
 * It shall be possible to save a beer to the 'My beers' view using the check-in functionality. 
+* It shall be possible to select if a beer was from tap or bottle. 
+* It shall be possible to record a barcode if the bottle option is selected. 
+* It shall be possible to rate a beer from 1 to 5 using stars (much like the app store). 
+* It shall be possible to take 3 photos per beer. 
+* It shall be possible to write a review for the beer. 
+
+
