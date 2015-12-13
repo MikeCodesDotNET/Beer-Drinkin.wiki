@@ -16,4 +16,41 @@ Section 1 provides a general description of the product and how it should work. 
 BeerDrinkin shall provide a social platform for beer lovers to share and review beers that they've consumed. With this data it shall be possible make accurate predictions for future beers the users may enjoy. To facilitate these requirements, the system shall allow users to search for beers using keywords and barcode as well as supporting the ability to create new beers which are missing from the database. The user shall be able to see a list of all the beers they've consumed as well as the ratings that they've provided. The system shall use the beer information provided from all users to make accurate recommendations using machine learning (ML). The more beers a user consumes and logs within BeerDrinkin, the recommendations shall improve to become extremely accurate. 
 
 #User Characteristics
-There are 3 main groups of users for the BeerDrinkin application. The first group of users is the system administrators. The system administrators are concerned with data integrity and system stability. This group has the highest computer skill set and is capable of supporting a cloud infrastructure using Azur or AWS. Their interaction with the system is 
+There are 2 main groups of users for the BeerDrinkin application. The first group of users shall be representatives from breweries who wish to gain more exposer for their beers. Their interaction with the backend infrastructure will be mostly for adding and modifying beer entries. The breweries will (once verified) be able to receive analytics on their beers activities through a web portal. 
+
+The second group of users is active beer drinkers (consumers). They will have some knowledge of beer and take an active interest in discovering new beers to rate and review. They will most likely have already used a competing system such as [Untappd](https://untappd.com) or [Beer Buddy](http://www.beerbuddyapp.com). These users will interact with the BeerDrinkin backend through client apps for iOS, Android and Windows. 
+
+#General Constraints
+##Software Limitations
+* The backend infrastructure shall need to support Microsoft .NET 4.6.
+* Visual Studio 2015 with C# .NET shall be used for the development of BeerDrinkin
+* C# 6.0 shall be used for development
+
+##Hardware limitations
+* Each client user shall need a mobile device capable of installing apps from an App Store. 
+* The backend infrastructure has been hosted on Microsoft Azure cloud platform. 
+
+#Assumptions and Dependencies
+* The application assumes no end user has experience with beer logging apps or social networks. 
+* It is assumed that the backend infrastructure can be dynamically scaled to grow and shrink in relation to demand. 
+* The system is dependant on the Microsoft .NET Framework to operate. 
+
+#Requirements Details
+##Client Apps
+The client apps are the consumer facing aspect of the BeerDrinkin project. These will target all major mobile platforms (including iOS, Android and Windows Phone). These will be developed using Xamarin and standard Microsoft Windows Phone development practices.
+
+###Search Input
+**Description**
+The system shall allow the user to search for beers based on both keywords or a unique identification code retrieved from a barcode. 
+
+####Keyword Search
+The keyword search functionality of BeerDrinkin will leverage Microsoft's Azure Search as a service technology. Searching will include full-text search scoped over the entire publicly accessible database (Beers, breweries, reviews). It shall be possible to do the following: 
+* Search for a beer using its name
+* Search for beers of a particular brewery
+* Scored results based on popularity of the returned beers. 
+* The search textfield should auto-complete using both fuzzy and infix matching. 
+* It shall be possible to filter search results by brewery and abv. 
+* It shall be possible to offer spelling corrections. 
+
+
+
